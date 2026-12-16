@@ -15,10 +15,10 @@
 {"url": "http://hello.肥猫.net/tv ","name": "🌳常┃肥猫安卓4"},
 {"url": "http://fm.litterfishs.kdns.fr/api.json ","name": "🌳常┃肥猫第三方"},
 {"url": "https://z.qiqiv.cn/666 ","name": "🌳常┃奇奇戏曲"},
-{"url": "http://ai.王二小放牛娃.top/ ","name": "🌳常┃王小二"},
-{"url": "http://new.王二小放牛娃.top ","name": "🌳常┃王小二备1"},
-{"url": "http://new.999888123.xyz ","name": "🌳常┃王小二备2"},
-{"url": "https://9280.kstore.vip/aiwex.json ","name": "🌳常┃王二凯速"},
+{"url": "http://ai.王二小放牛娃.top/ ","name": "🌳常┃放牛/唐三"},
+{"url": "http://new.王二小放牛娃.top ","name": "🌳常┃放牛/唐三1"},
+{"url": "http://new.999888123.xyz ","name": "🌳常┃放牛/唐三2"},
+{"url": "https://9280.kstore.vip/aiwex.json ","name": "🌳常┃放牛/唐三凯速"},
 {"url": "http://www.y456y.com ","name": "🌳常┃摸鱼"},
 {"url": "http://我不是.摸鱼儿.cc/ ","name": "🌳常┃摸鱼备"},
 {"url": "https://www.小不点.com/ ","name": "🌳常┃摸鱼备2"},
@@ -26,7 +26,6 @@
 {"url": "http://www.嗷呜.cc/tv ","name": "🌳常┃嗷呜"},
 {"url": "http://www.2525666.xyz/tv ","name": "🌳常┃嗷呜备1"},
 {"url": "http://www.英格里希嗷呜.top/tv ","name": "🌳常┃嗷呜备2"},
-{"url": "https://xn.v.nxog.top/m/?ou=公众号装歌app&mz=index&jar=index&b=xn ","name": "🌳常┃欧歌"},
 {"url": "https://9877.kstore.space/sun.json ","name": "🌳常┃潇洒"},
 {"url": "https://space.四次元.com ","name": "🌳常┃潇洒备用"},
 //github 项目
@@ -58,9 +57,9 @@
 
 //md5源 影视 webhtv 默影视 可以批量导入，    uzn  蚂蚁影视 AinanPlayer tvs   神秘猫源的CatPawPlayer  单个线路导入
 
-{"url": "https://9280.kstore.vip/cat/index.js.md5 ","name": "🐈猫源┃牛二"},
-{"url": "http://wexfnw:wexfnw@cat.xn--4kq62z5rby2qupq9ub.top/index.js.md5 ","name": "🐈猫源┃牛二备1"},
-{"url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js.md5 ","name": "🐈猫源┃牛二备2"},
+{"url": "https://9280.kstore.vip/cat/index.js.md5 ","name": "🐈猫源┃放牛/唐三"},
+{"url": "http://wexfnw:wexfnw@cat.xn--4kq62z5rby2qupq9ub.top/index.js.md5 ","name": "🐈猫源┃放牛/唐三备1"},
+{"url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js.md5 ","name": "🐈猫源┃放牛/唐三备2"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js.md5 ","name": "🐈猫源┃Lmentor"},
 {"url": "https://woleigedouer:woleigedouer@catpaw.douer.me/index.js.md5 ","name": "🐈猫源┃豆儿"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/douer/index.js.md5 ","name": "🐈猫源┃豆儿备用"},
@@ -75,7 +74,12 @@
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/xymn2023/catbox/refs/heads/main/av/index.js.md5 ","name": "🐈猫源┃兔兔佬 JSTV源"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js.md5 ","name": "🐈猫源┃潇洒1"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/wangdacui003/hmtv/main/index.js.md5 ","name": "🐈猫源┃潇洒2"},
-{"url": "https://gh-proxy.org/https://raw.githubusercontent.com/LeelandoAi/LeeCatPaw/refs/heads/main/index.js.md5 ","name": "🐈猫源┃狸猫视界"}
+{"url": "https://gh-proxy.org/https://raw.githubusercontent.com/LeelandoAi/LeeCatPaw/refs/heads/main/index.js.md5 ","name": "🐈猫源┃狸猫视界"},
+{"url": "https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5 ","name": "🐈猫源┃彩豆"}
 
 ]}
+
+
+
+
 
