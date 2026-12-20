@@ -9,7 +9,7 @@
 {"url": "http://fty.888484.xyz/tv  ","name": "🌳常┃饭太硬备2"},
 {"url": "http://fty.333232.xyz/tv ","name": "🌳常┃饭太硬备3"},
 {"url": "https://cdn09022024.gitlink.org.cn/api/v1/repos/xxooo/in/raw/in.bmp ","name": "🌳常┃饭太硬江福建"},
-{"url": "http://肥猫.net/tv ","name": "🌳常┃肥猫宝贝"},
+{"url": "http://肥猫.net/ ","name": "🌳常┃肥猫宝贝"},
 {"url": "http://hello.肥猫.net ","name": "🌳常┃肥猫/备1"},
 {"url": "https://w.junce.dpdns.org/fm.gif ","name": "🌳常┃肥猫/备2"},
 {"url": "http://hello.肥猫.net/tv ","name": "🌳常┃肥猫安卓4"},
@@ -75,11 +75,8 @@
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js.md5 ","name": "🐈猫源┃潇洒1"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/wangdacui003/hmtv/main/index.js.md5 ","name": "🐈猫源┃潇洒2"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/LeelandoAi/LeeCatPaw/refs/heads/main/index.js.md5 ","name": "🐈猫源┃狸猫视界"},
-{"url": "https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5 ","name": "🐈猫源┃彩豆"}
+{"url": "https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5 ","name": "🐈猫源┃彩豆"},
+{"url": "https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5 ","name": "🐈猫源┃路也迢迢"}
 
 ]}
-
-
-
-
 

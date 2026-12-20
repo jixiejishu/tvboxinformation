@@ -1,0 +1,13 @@
+//来自于网络收集。如果有需要可以自行复制 
+
+{"urls": [
+//QQ群纯小白群 137475118
+{"url": "http://肥猫.net/ ","name": "肥猫接口"},
+{"url": "http://hello.肥猫.net ","name": "备用1"},
+{"url": "https://w.junce.dpdns.org/fm.gif ","name": "备用2"},
+{"url": "http://hello.肥猫.net/tv ","name": "安卓4专用"},
+{"url": "file:///TVBox/肥猫/android4/config.json ","name": "本地安卓4版"},
+{"url": "clan://localhost/TVBox/肥猫/android4/config.json ","name": "影视仓本地安卓4版"}
+
+
+]}
