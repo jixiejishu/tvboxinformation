@@ -1,0 +1,35 @@
+
+
+
+
+#freetv
+https://freetv.us.ci/live.m3u
+#freetv备用1
+https://gh-proxy.org/https://raw.githubusercontent.com/wangjiayun110-art/iptv-web/refs/heads/master/live.m3u
+
+
+#maflya1
+https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mafly1
+#maflya2
+https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mafly.m3u
+
+
+#裤佬
+https://iptv.445569.xyz/live.m3u
+
+
+
+
+
+
+#kakaxii v4 4h 
+http://kakaxi.indevs.in/iptv.txt
+#kakaxii v4 4h  git
+https://gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/refs/heads/main/iptv.txt
+
+
+#咪咕
+https://gh-proxy.org/https://raw.githubusercontent.com/ioptu/migu-video/refs/heads/main/migu.m3u
+
+
+
