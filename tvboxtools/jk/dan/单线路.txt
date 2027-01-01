@@ -59,8 +59,12 @@ https://space.四次元.com
 
 //https://gh-proxy.com/ :
 
-G┃高天流云:
+G┃高天流云1:
+https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json
+G┃高天流云2:
 https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js.json
+G┃高天流云自用:
+https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/dianshi.json
 G┃南风:
 https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json
 G┃香雅情:
@@ -78,33 +82,37 @@ https://gh-proxy.org/https://raw.githubusercontent.com/lubin776/0/refs/heads/mai
 G┃兔兔佬:
 https://gh-proxy.org/https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/main/all_direct.json
 
-//https://gh.xxooo.cf/:
+https://www.jsdelivr.com/:
 
-G备1┃高天流云:
-https://gh.xxooo.cf/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js.json
+G备1┃高天流云1:
+https://cdn.jsdelivr.net/gh/qist/tvbox@master/jsm.json
+G备1┃高天流云2:
+https://cdn.jsdelivr.net/gh/qist/tvbox@master/js.json
+G备1┃高天流云自用:
+https://cdn.jsdelivr.net/gh/qist/tvbox@master/dianshi.json
 G备1┃南风:
-https://gh.xxooo.cf/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json
+https://cdn.jsdelivr.net/gh/yoursmile66/TVBox@main/XC.json
 G备1┃香雅情:
-https://gh.xxooo.cf/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/refs/heads/main/XYQTVBox.json
+https://cdn.jsdelivr.net/gh/xyq254245/xyqonlinerule@main/XYQTVBox.json
 G备1┃多多在线:
-https://gh.xxooo.cf/https://raw.githubusercontent.com/leevi0709/one/refs/heads/main/config.bin
+https://cdn.jsdelivr.net/gh/leevi0709/one@main/config.bin
 G备1┃裤老:
-https://gh.xxooo.cf/https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/refs/heads/Jsnzkpg/Jsnzkpg
+https://cdn.jsdelivr.net/gh/Jsnzkpg/Jsnzkpg@Jsnzkpg/Jsnzkpg
 G备1┃maflya:
-https://gh.xxooo.cf/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mafly2
+https://cdn.jsdelivr.net/gh/mhmdxahmd/mafly@main/MAfly1/mafly2
 G备1┃小米:
-https://gh.xxooo.cf/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json
+https://cdn.jsdelivr.net/gh/ggrrttyyiii/CatVodSpider@main/json/demo.json
 G备1┃奇奇少儿频道:
-https://gh.xxooo.cf/https://raw.githubusercontent.com/lubin776/0/refs/heads/main/tvbox/b2.json
+https://cdn.jsdelivr.net/gh/lubin776/0@main/tvbox/b2.json
 G备1┃兔兔佬:
-https://gh.xxooo.cf/https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/main/all_direct.json
+https://cdn.jsdelivr.net/gh/xiaobaitulele/xptv@main/main/all_direct.json
 
 
 
 ZB:
 https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/zyt/refs/heads/main/xszb.json
 ZB备:
-https://gh.xxooo.cf/https://raw.githubusercontent.com/jixiejishu/zyt/refs/heads/main/xszb.json
+https://cdn.jsdelivr.net/gh/jixiejishu/zyt@main/xszb.json
 
 //md5源 影视 webhtv 默影视 可以批量导入，    uzn  蚂蚁影视 AinanPlayer tvs   神秘猫源的CatPawPlayer  单个线路导入
 
@@ -147,13 +155,6 @@ https://gh-proxy.org/https://raw.githubusercontent.com/wangdacui003/hmtv/main/in
 https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5
 🐈猫源┃路也迢迢:
 https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5
-
-
-
-
-
-
-
 
 
 
